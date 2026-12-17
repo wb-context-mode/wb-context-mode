@@ -1,0 +1,50 @@
+{
+  "node": "v24.24.0",
+  "lines": 80000,
+  "exec": {
+    "call_ms": 748,
+    "reply_chars": 2046,
+    "sid_ok": true,
+    "indexed_80k": true
+  },
+  "read_tail": {
+    "n": 14,
+    "min": 0.26,
+    "median": 0.31,
+    "p95": 0.47,
+    "max": 0.47
+  },
+  "read_mid": {
+    "n": 14,
+    "min": 0.28,
+    "median": 0.32,
+    "p95": 0.36,
+    "max": 0.36
+  },
+  "read_correct": true,
+  "search_fts_ms": {
+    "n": 7,
+    "min": 0.69,
+    "median": 0.74,
+    "p95": 0.93,
+    "max": 0.93
+  },
+  "search_zh_ms": {
+    "n": 7,
+    "min": 0.35,
+    "median": 0.38,
+    "p95": 0.41,
+    "max": 0.41
+  },
+  "batch_12": {
+    "call_ms": 1276.9,
+    "reply_chars": 1031,
+    "all_ok": true
+  },
+  "shell": {
+    "works": true,
+    "reply": "session=ses_mxs0gxzu9fa5fd language=shell exit=0 213ms"
+  },
+  "stats_reply": "wb-context · workspace=<TEMP>/wbctx-bench-5hUiYm\nsessions 14 · 索引内容 6.55 MB / 80013 行 · db 47.11 MB\n  batch: 12 个 · 158 B · 12 行\n  execute: 2 个 · 6.55 MB · 80001 行\ncounters: execute=2 · read=31 · search=16 · batch=12\ndb: <TEMP>\\wbctx-bench-5hUiYm\\bench.db",
+  "stderr_bytes": 0
+}
